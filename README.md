@@ -1,5 +1,7 @@
 # 🏖️ Robô Autônomo de Limpeza Costeira e Monitoramento Ambiental (RALCMA)
 
+Henrique de Oliveira & Paulo Vieira
+
 > Sistema robótico móvel baseado em ESP32 e visão computacional para detecção e coleta de pequenos resíduos sólidos na faixa de areia de praias e lagoas, integrado a uma plataforma web de georreferenciamento e monitoramento costeiro no estado de Alagoas.
 
 ## 👁️ Visão Geral
